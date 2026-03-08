@@ -1,0 +1,27 @@
+body{
+    font-family: 'Arial';
+    background-color: rgb(51, 255, 0);
+}
+h1{
+    color: rgb(218, 203, 203);
+}
+a{
+    color: rgb(75, 49, 172);
+}
+a:hover{
+    color: rgb(57, 110, 223);
+}
+ul>li{
+    font-weight: bold;
+}
+ul li:nth-child(2)
+{
+    background-color: rgb(255, 0, 200);
+}
+ul lo::before{
+    content: :🚀;
+}
+p::first-letter{
+    font-size: 200%;
+    color: rgb(209, 88, 88);
+}
